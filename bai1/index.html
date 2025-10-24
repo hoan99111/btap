@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PureSkin - Mỹ phẩm thiên nhiên</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <!-- ten cua hang -->
+      <h1>PureSkin Natural Cosmetics</h1>
+
+      <!-- navigator -->
+      <nav>
+        <ul>
+          <li><a href="#">Trang chủ</a></li>
+          <li><a href="#">Sản phẩm</a></li>
+          <li><a href="#">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h2>Chăm sóc làn da bạn bằng sự thuần khiết của thiên nhiên</h2>
+        <p>
+          PureSkin mang đến dòng sản phẩm làm đẹp an toàn, dịu nhẹ và thân thiện
+          với môi trường.
+        </p>
+      </section>
+
+      <section id="product-section">
+        <h2>Sản phẩm nổi bật</h2>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Tìm kiếm sản phẩm..."
+        />
+        <button id="searchBtn">Tìm</button>
+        <button id="addProductBtn">Thêm sản phẩm</button>
+
+        <div id="product-list">
+          <article class="product-item">
+            <img
+              src="https://product.hstatic.net/1000301613/product/sua-rua-mat-tra-xanh-150ml_1d3e5a023e82475b91ac346703167f13.jpg"
+              alt="Sữa rửa mặt trà xanh"
+            />
+            <h3 class="product-name+">Sữa rửa mặt trà xanh</h3>
+            <p>Làm sạch nhẹ nhàng, giảm dầu và mụn.</p>
+            <p class="product-price">190.000₫</p>
+          </article>
+
+          <article class="product-item">
+            <img src="https://bizweb.dktcdn.net/100/444/220/products/b62781a54d49f969766a1e329c977e69.jpg?v=1646292890897" alt="Kem dưỡng hoa cúc" />
+            <h3 class="product-name">Kem dưỡng hoa cúc</h3>
+            <p>Dưỡng ẩm sâu, làm dịu làn da nhạy cảm.</p>
+            <p class="product-price">280.000₫</p>
+          </article>
+
+          <article class="product-item">
+            <img
+              src="https://xachtaynhat.net/wp-content/uploads/2020/05/mat-na-tro-Innisfre.jpg"
+              alt="Mặt nạ đất sét thiên nhiên"
+            />
+            <h3 class="product-name">Mặt nạ đất sét thiên nhiên</h3>
+            <p>Làm sạch sâu, se khít lỗ chân lông.</p>
+            <p class="product-price">150.000₫</p>
+          </article>
+        </div>
+
+        <!-- Form thêm sản phẩm -->
+        <form id="addProductForm" class="hidden">
+          <h3>Thêm sản phẩm mới</h3>
+          <label for="newName">Tên sản phẩm:</label>
+          <input type="text" id="newName" required />
+
+          <label for="newPrice">Giá:</label>
+          <input type="number" id="newPrice" required />
+
+          <label for="newDesc">Mô tả:</label>
+          <textarea id="newDesc" rows="3"></textarea>
+
+          <button type="submit">Thêm</button>
+        </form>
+      </section>
+
+      <section id="contact">
+        <h2>Liên hệ với chúng tôi</h2>
+        <form>
+          <label>Tên:</label>
+          <input type="text" required />
+          <label>Email:</label>
+          <input type="email" required />
+          <label>Tin nhắn:</label>
+          <textarea></textarea>
+          <button type="submit">Gửi</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>2025 PureSkin | Mỹ phẩm thiên nhiên cho làn da Việt</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
